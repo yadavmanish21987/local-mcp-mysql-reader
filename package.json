@@ -7,6 +7,10 @@
   "bin": {
     "local-mcp-mysql-reader": "dist/index.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yadavmanish21987/local-mcp-mysql-reader.git"
+  },
   "scripts": {
     "build": "tsc"
   },
