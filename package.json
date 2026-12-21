@@ -11,6 +11,9 @@
     "type": "git",
     "url": "https://github.com/yadavmanish21987/local-mcp-mysql-reader.git"
   },
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc"
   },
@@ -21,7 +24,7 @@
     "ai",
     "local"
   ],
-  "author": "",
+  "author": "Manish Yadav <yadavmanish21987@gmail.com>",
   "license": "ISC",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",
