@@ -1,7 +1,7 @@
 # local-mcp-mysql-reader
 
 [![npm version](https://img.shields.io/npm/v/local-mcp-mysql-reader.svg)](https://www.npmjs.com/package/local-mcp-mysql-reader)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
 
 An open-source [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that allows AI assistants (Cursor, Claude Desktop, Windsurf, Antigravity, etc.) to safely read schemas and execute `SELECT` queries on your local MySQL databases.
 
